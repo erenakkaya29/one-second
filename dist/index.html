@@ -2,15 +2,15 @@
 <html lang="tr">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#172720"><title>Bir Saniye · Türkçe konuşma laboratuvarı</title>
+  <meta name="theme-color" content="#172720"><title>One Second · Türkçe konuşma laboratuvarı</title>
   <link rel="stylesheet" href="styles.css">
   <script defer src="data.js"></script><script defer src="app.js"></script>
 </head>
 <body>
-<header><div class="wrap mast"><a class="brand" href="#demo" aria-label="Bir Saniye, demo"><svg width="35" height="36" viewBox="0 0 35 36" aria-hidden="true"><g fill="currentColor"><rect x="1" y="13" width="4" height="11" rx="2"/><rect x="8" y="6" width="4" height="24" rx="2"/><rect x="15" y="2" width="4" height="32" rx="2"/><rect x="22" y="8" width="4" height="20" rx="2"/><rect x="29" y="14" width="4" height="8" rx="2"/></g></svg>Bir Saniye</a><nav aria-label="Sayfa"><a href="#demo">Dinleme odası</a><a href="#method">Yöntem</a></nav></div></header>
+<header><div class="wrap mast"><a class="brand" href="#demo" aria-label="One Second, demo"><svg width="35" height="36" viewBox="0 0 35 36" aria-hidden="true"><g fill="currentColor"><rect x="1" y="13" width="4" height="11" rx="2"/><rect x="8" y="6" width="4" height="24" rx="2"/><rect x="15" y="2" width="4" height="32" rx="2"/><rect x="22" y="8" width="4" height="20" rx="2"/><rect x="29" y="14" width="4" height="8" rx="2"/></g></svg>One Second</a><nav aria-label="Sayfa"><a href="#demo">Dinleme odası</a><a href="#method">Yöntem</a></nav></div></header>
 <main class="wrap">
   <section id="demo" aria-labelledby="headline">
-    <div class="hero"><div><p class="eyebrow">Türkçe konuşma laboratuvarı</p><h1 id="headline">Bir saniye<span>.</span></h1></div><p>Asistan konuşurken araya gir. Aynı sesi iki modelin nasıl duyduğunu karşılaştır.</p></div>
+    <div class="hero"><div><p class="eyebrow">Türkçe konuşma laboratuvarı</p><h1 id="headline">One Second<span>.</span></h1></div><p>Asistan konuşurken araya gir. Aynı sesi iki modelin nasıl duyduğunu karşılaştır.</p></div>
     <div class="desk">
       <aside><div class="sidehead"><h2>Kayıtlar</h2><span id="count"></span></div><div id="playlist"></div><p class="credit">Türkçe açık ses kayıtları<br><a href="https://huggingface.co/datasets/google/fleurs">Google FLEURS</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></aside>
       <section class="console" aria-labelledby="sample-title">
@@ -31,5 +31,5 @@
     <section id="metrics" hidden><h3>Ayrılmış kayıtlardaki sonuçlar</h3><div class="scroll"><table><thead><tr><th>Yöntem</th><th>WER</th><th>CER</th><th>Toplam süre</th><th>Medium çağrısı</th></tr></thead><tbody id="results"></tbody></table></div></section>
     <details><summary>Sayı teyidini dene</summary><p>Bu ayrı alıştırmada sıfır ile doksan dokuz arasında iki sayı yaz. Örneğin “on yedi” ile “17” aynı değerdir. Fark varsa asistan teyit ister. İki model aynı yanlış değeri verdiğinde bu kural hatayı yakalayamaz.</p><div class="inputs"><label>Small sayı değeri<input id="value1" type="text" value="on yedi"></label><label>Medium sayı değeri<input id="value2" type="text" value="18"></label><button class="light" id="tryRule">Kuralı dene</button></div><p id="ruleResult" role="status"></p></details>
   </section>
-</main><footer><div class="wrap"><b>Bir Saniye</b><span id="attr"></span></div></footer>
+</main><footer><div class="wrap"><b>One Second</b><span id="attr"></span></div></footer>
 </body></html>

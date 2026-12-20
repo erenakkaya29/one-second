@@ -2,7 +2,7 @@
 (() => {
   const $ = id => document.getElementById(id);
   const text = (id, value) => { $(id).textContent = value ?? ""; };
-  const data = window.BIR_SANIYE;
+  const data = window.ONE_SECOND;
   if (!data?.examples?.length) {
     text("status", "Bu pakette örnek kaydı bulunamadı.");
     $("start").disabled = $("listen").disabled = true;

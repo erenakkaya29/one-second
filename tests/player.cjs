@@ -43,7 +43,7 @@ const sandbox=vm.createContext({window,document,AudioContext,OfflineAudioContext
   location:{protocol:"http:"},setInterval:fn=>{interval=fn;return 1;},clearInterval:()=>{interval=null;}});
 for(const name of ["data.js","app.js"])vm.runInContext(fs.readFileSync(path.join(dist,name),"utf8"),sandbox);
 async function main(){
-  const examples=window.BIR_SANIYE.examples;
+  const examples=window.ONE_SECOND.examples;
   assert.equal(elements.playlist.children.length,examples.length);
   for(let i=0;i<examples.length;i++){
     elements.playlist.children[i].onclick();

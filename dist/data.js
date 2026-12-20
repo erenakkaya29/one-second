@@ -1,4 +1,4 @@
-window.BIR_SANIYE = {
+window.ONE_SECOND = {
   "mode": "archive",
   "threshold": null,
   "source": "FLEURS Türkçe test · Önceki Whisper deneyi",

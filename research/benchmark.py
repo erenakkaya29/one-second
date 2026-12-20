@@ -1,4 +1,4 @@
-"""Bir Saniye: corpus selection, paired routing experiment and browser export."""
+"""One Second: corpus selection, paired routing experiment and browser export."""
 import csv
 import gc
 import hashlib
@@ -444,7 +444,7 @@ def export(run, rows, small, medium, site):
     for ex in examples:
         wave,sr = sf.read(run/ex["audio"])
         sf.write(site/ex["audio"], wave, sr, subtype="PCM_16")
-    (site/"data.js").write_text("window.BIR_SANIYE = "+json.dumps(result,ensure_ascii=False,allow_nan=False)+";\n",
+    (site/"data.js").write_text("window.ONE_SECOND = "+json.dumps(result,ensure_ascii=False,allow_nan=False)+";\n",
                                 encoding="utf-8")
     save(run/"results.json",result)
     with (run/"paired_predictions.csv").open("w",encoding="utf-8",newline="") as f:

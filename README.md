@@ -1,8 +1,8 @@
-# Bir Saniye
+# One Second
 
 When should a Turkish voice assistant pay for a second transcription, and when should it ask the caller to repeat a number?
 
-[Listen to the demo](https://erenakkaya29.github.io/bir-saniye/) · [Open the experiment in Google Colab](https://colab.research.google.com/github/erenakkaya29/bir-saniye/blob/main/research/Bir_Saniye.ipynb)
+[Listen to the demo](https://erenakkaya29.github.io/one-second/) · [Open the experiment in Google Colab](https://colab.research.google.com/github/erenakkaya29/one-second/blob/main/research/One_Second.ipynb)
 
 Start the greeting, then press **Araya gir**. The public recording plays while the assistant is speaking. The detector listens to the caller channel and cuts the greeting when it detects sustained speech. Compare what you heard with the two transcripts. The demo plays entirely in the browser.
 
@@ -31,7 +31,7 @@ The split is by sentence identity. Corpus WER and CER pool edit counts over refe
 
 ## Run and publish the demo
 
-From the project directory, `python -m http.server 8000 --directory dist` serves the demo at `http://localhost:8000`. For an offline copy, run `python tools/build_offline.py dist Bir_Saniye.html` and open the resulting file. It includes the recordings and both assistant prompts.
+From the project directory, `python -m http.server 8000 --directory dist` serves the demo at `http://localhost:8000`. For an offline copy, run `python tools/build_offline.py dist One_Second.html` and open the resulting file. It includes the recordings and both assistant prompts.
 
 To publish to GitHub Pages, push the project to your repository, select **Settings → Pages → Source → GitHub Actions**, then run **Actions → Publish demo → Run workflow** on the default branch. The workflow publishes only `dist/` and returns the live URL in the deployment summary. Replace the first link above with that URL before sharing.
 

@@ -43,7 +43,7 @@ class RoutingTest(unittest.TestCase):
         self.assertTrue(any(x["sameWrongNumber"] for x in examples))
 
     def test_notebook_definitions(self):
-        notebook = json.loads((ROOT / "research/Bir_Saniye.ipynb").read_text(encoding="utf-8"))
+        notebook = json.loads((ROOT / "research/One_Second.ipynb").read_text(encoding="utf-8"))
         defined = set()
         for cell in notebook["cells"]:
             code = "".join(cell["source"])

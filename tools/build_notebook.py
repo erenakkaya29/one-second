@@ -9,7 +9,7 @@ cells = []
 
 
 def cell(kind, text):
-    value = {"cell_type": kind, "metadata": {}, "id": f"bir-saniye-{len(cells):02d}",
+    value = {"cell_type": kind, "metadata": {}, "id": f"one-second-{len(cells):02d}",
              "source": text.strip("\n").splitlines(keepends=True)}
     if kind == "code":
         value.update(execution_count=None, outputs=[])
@@ -24,7 +24,7 @@ def code(text):
     cell("code", text)
 
 
-md("""# Bir Saniye
+md("""# One Second
 **Türkçe bir sesli asistan ne zaman tekrar dinlemeli?** Aynı kaydı dinleyen Small ve Medium'u eşleştir. Small'ın düşük puan verdiği kayıtları ikinci kez okumak, aynı sayıda rastgele kaydı okumaktan daha iyi mi?
 
 Colab'da **Çalışma zamanı → Çalışma zamanı türünü değiştir → T4 GPU** seç. Hücreleri sırayla çalıştır. Kör etiketleme ve eşik seçimi senin kararını bekler. Kurulumdan sonra fonksiyon hücrelerini bir kez çalıştırman yeterli.
@@ -55,7 +55,7 @@ md("""## 1 · Örneklemi sabitle
 Varsayılan 80 kaydı, cümle başına bir kayıt olacak şekilde yarı yarıya ayırıyoruz. Süre kısıtlıysa **sesleri incelemeden** önce 40'ı seç. İki seçenek için de eğitim veya resmî test verisi kullanılmaz. Dosyalar oturumun çalışma alanına yazılır. Oturum silinirse dosyalar da kaybolur. Kalıcı kayıt için `RUN_ROOT` değerini bağladığın Drive klasörüne değiştirebilirsin.""")
 code("""N = 80  # 80 → 40 geliştirme + 40 son karşılaştırma; kısa sürüm 40 → 20 + 20
 RUN_ROOT = Path("/content")
-run = RUN_ROOT / f"bir-saniye-{N}"
+run = RUN_ROOT / f"one-second-{N}"
 rows = prepare(run, n=N)
 dev = [r for r in rows if r["split"] == "dev"]
 heldout = [r for r in rows if r["split"] == "holdout"]
@@ -136,7 +136,7 @@ print("Sonuç dosyası", archive)
 files.download(str(archive))""")
 md("""### README için kendi bulgun
 Üç İngilizce cümle yaz. Hangi kayıtta ikinci okuma anlamlı bir hatayı düzeltti? Hangi kayıtta süre harcadı ama kritik alanı düzeltemedi? Telefon hattında önce hangi varsayımı test ederdin?""")
-notebook = {"cells": cells, "metadata": {"accelerator":"GPU","colab":{"name":"Bir_Saniye.ipynb"},
+notebook = {"cells": cells, "metadata": {"accelerator":"GPU","colab":{"name":"One_Second.ipynb"},
             "kernelspec":{"name":"python3","display_name":"Python 3"},"language_info":{"name":"python"}},
             "nbformat":4,"nbformat_minor":5}
-(research/"Bir_Saniye.ipynb").write_text(json.dumps(notebook,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
+(research/"One_Second.ipynb").write_text(json.dumps(notebook,ensure_ascii=False,indent=1)+"\n",encoding="utf-8")
