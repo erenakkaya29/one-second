@@ -17,7 +17,7 @@ Start the greeting, then press **Araya gir**. The public recording plays while t
 This comparison used a fixed run order. The original notebook did not record per-clip timings or include explicit GPU synchronization. The new validation experiment below measures selective second reads separately.
 <!-- FINDINGS:END -->
 
-**Researcher's notes.** After listening and measuring, write three sentences here. In which clip did the second read help? Where did it cost time without fixing the important word? What would you test first on a telephone call?
+**Listening guide.** Compare the numbers in each transcript with the recording. Did the second pass correct a number, repeat the same error or introduce a new one? Which cases would warrant asking the caller to repeat the number?
 
 ## Reproduce the routing decision
 
